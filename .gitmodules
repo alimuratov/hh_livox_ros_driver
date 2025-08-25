@@ -1,0 +1,3 @@
+[submodule "hh_Livox-SDK"]
+	path = hh_Livox-SDK
+	url = https://github.com/alimuratov/hh_Livox-SDK.git
